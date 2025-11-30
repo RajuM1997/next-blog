@@ -4,3 +4,10 @@ dist
 build
 .log
 .logger
+/src/generated/prisma
+
+/src/generated/prisma
+
+/src/generated/prisma
+
+/src/generated/prisma

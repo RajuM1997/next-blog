@@ -1,6 +1,8 @@
 import compression from "compression";
 import cors from "cors";
 import express from "express";
+import { userRouter } from "./modules/user/user.route";
+import { postRoute } from "./modules/post/post.route";
 
 const app = express();
 
@@ -16,11 +18,13 @@ app.use(
   })
 );
 
+app.use("/api/v1/user", userRouter);
+app.use("/api/v1/post", postRoute);
+
 // Default route for testing
 app.get("/", (_req, res) => {
   res.send("API is running");
 });
-
 
 // 404 Handler
 app.use((req, res, next) => {
